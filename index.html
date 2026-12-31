@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد | الموقع الشخصي</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-color: #38bdf8;
+        }
+        .light-theme {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #0f172a;
+            --text-muted: #64748b;
+            --primary-color: #0284c7;
+            --accent-color: #0284c7;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .theme-toggle {
+            text-align: left;
+            margin-bottom: 1rem;
+        }
+        .theme-btn {
+            background: var(--card-bg);
+            border: 1px solid var(--text-muted);
+            color: var(--text-color);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: var(--card-bg);
+            border-radius: 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+        .location {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        .greeting-msg {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        .bio {
+            font-size: 1.15rem;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        section {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--text-muted);
+            padding-bottom: 0.5rem;
+        }
+        ul {
+            list-style-type: none;
+        }
+        li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+            display: flex;
+            justify-content: space-between;
+        }
+        li:last-child {
+            border-bottom: none;
+        }
+        .interactive-box {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        .btn {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: opacity 0.2s;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        #interactiveResult {
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="theme-toggle">
+            <button class="theme-btn" id="themeToggleBtn">☀️ تبديل الوضع</button>
+        </div>
+
+        <header>
+            <div id="timeGreeting" class="greeting-msg"></div>
+            <h1>أحمد</h1>
+            <p class="location">📍 أحد رفيدة، أبها، المملكة العربية السعودية</p>
+            <p class="bio">أهلاً بك في موقعي الشخصي. شغوف بالتكنولوجيا، تطوير الذات، استكشاف التقنية الحديثة والذكاء الاصطناعي.</p>
+        </header>
+
+        <section>
+            <h2>عني</h2>
+            <p>أعيش في منطقة عسير الخلابة، وأسعى دائماً للتعلم المستمر وتطوير مشروعات تقنية مبتكرة تسهم في تسهيل الحياة.</p>
+        </section>
+
+        <section>
+            <h2>المهارات والاهتمامات</h2>
+            <ul>
+                <li><span>تطوير البرمجيات والتقنية</span> <span>⭐ متقدم</span></li>
+                <li><span>الذكاء الاصطناعي والأدوات الذكية</span> <span>⭐ شغوف</span></li>
+                <li><span>القراءة وتطوير الذات</span> <span>⭐ مستمر</span></li>
+            </ul>
+        </section>
+
+        <section class="interactive-box">
+            <h2>مساحة تفاعلية (JavaScript)</h2>
+            <p>اضغط على الزر أدناه لاكتشاف رسالة ترحيب خاصة بك:</p>
+            <button class="btn" id="greetBtn">اضغط هنا</button>
+            <div id="interactiveResult"></div>
+        </section>
+
+        <footer>
+            <p>تم التصميم والتطوير بواسطة المساعد الذكي مومو (MUMU) ✨</p>
+        </footer>
+    </div>
+
+    <script>
+        // 1. Dynamic Greeting based on time of day
+        const hour = new Date().getHours();
+        const greetingEl = document.getElementById('timeGreeting');
+        if (hour < 12) {
+            greetingEl.textContent = '☀️ صباح الخير!';
+        } else if (hour < 18) {
+            greetingEl.textContent = '🌤️ طاب يومك!';
+        } else {
+            greetingEl.textContent = '🌙 مساء الخير!';
+        }
+
+        // 2. Interactive Button Action
+        const greetBtn = document.getElementById('greetBtn');
+        const resultEl = document.getElementById('interactiveResult');
+        const messages = [
+            "أهلاً بك يا زائرنا الكريم في موقع أحمد! 🚀",
+            "سعداء بزيارتك، نتمنى لك وقتاً ممتعاً ومفيداً! ✨",
+            "التكنولوجيا والابتكار يبدءان بخطوة.. شكراً لاختيارك تصفح موقعنا! 💡",
+            "أحد رفيدة وأبها ترحب بك أجمل ترحيب! 🏔️"
+        ];
+
+        greetBtn.addEventListener('click', () => {
+            const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+            resultEl.textContent = randomMsg;
+        });
+
+        // 3. Theme Toggle
+        const themeToggleBtn = document.getElementById('themeToggleBtn');
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            if (document.body.classList.contains('light-theme')) {
+                themeToggleBtn.textContent = '🌙 الوضع الليلي';
+            } else {
+                themeToggleBtn.textContent = '☀️ الوضع الفاتح';
+            }
+        });
+    </script>
+</body>
+</html>
